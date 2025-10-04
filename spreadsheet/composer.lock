@@ -1,0 +1,66 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "e7be5202ae51a083b757491d549a9ead",
+    "packages": [
+        {
+            "name": "asharma327/apispreadsheets-php",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/asharma327/apispreadsheets-php.git",
+                "reference": "6d6aed62efaebcfe891065437b1d5025b3187212"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/asharma327/apispreadsheets-php/zipball/6d6aed62efaebcfe891065437b1d5025b3187212",
+                "reference": "6d6aed62efaebcfe891065437b1d5025b3187212",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "php": ">=7.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "ApiSpreadsheets\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Api Spreadsheets",
+                    "homepage": "https://www.apispreadsheets.com"
+                }
+            ],
+            "description": "Api Spreadsheets PHP Library",
+            "keywords": [
+                "api spreadsheets",
+                "apispreadsheets.com",
+                "spreadsheets"
+            ],
+            "support": {
+                "issues": "https://github.com/asharma327/apispreadsheets-php/issues",
+                "source": "https://github.com/asharma327/apispreadsheets-php/tree/1.0.1"
+            },
+            "time": "2022-05-23T14:16:20+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}
